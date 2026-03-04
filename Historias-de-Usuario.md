@@ -1,4 +1,4 @@
-HU001 – Crear Evento
+**HU001 – Crear Evento**
 Identificador | HU001
 -- | --
 Nombre | Crear Evento
@@ -10,6 +10,7 @@ Criterios de aceptación | • El nombre del evento no puede estar vacío
   | • No debe existir un evento con el mismo nombre y fecha
   | • El evento debe guardarse correctamente y mostrarse en la lista
 Autor | Tatiana Bravo / Dana Salazar
+
 Criterio | Comentario | Realizado por | Solucionado
 -- | -- | -- | --
 Independiente | Puede desarrollarse como módulo propio dentro del sistema | Tatiana Bravo / Dana Salazar | Sí
@@ -22,7 +23,7 @@ Testeable | Puede verificarse mediante validaciones y pruebas funcionales | Tati
 
 
 
-HU002 – Comprar Boletas
+**HU002 – Comprar Boletas**
 Identificador | HU002
 -- | --
 Nombre | Comprar Boletas
@@ -48,7 +49,7 @@ Testeable | Se puede validar mediante pruebas de disponibilidad, límite y reser
 
 
 
-HU003 – Reportar Pago de Boletas
+**HU003 – Reportar Pago de Boletas**
 Identificador | HU003
 -- | --
 Nombre | Reportar Pago
@@ -73,7 +74,7 @@ Testeable | Se comprueba validando reserva existente y coincidencia del valor pa
 
 
 
-HU004 – Ver Compras Realizadas
+**HU004 – Ver Compras Realizadas**
 Identificador | HU004
 -- | --
 Nombre | Ver Compras Realizadas
@@ -98,7 +99,7 @@ Testeable | Se puede validar revisando el orden y los datos mostrados | Tatiana 
 
 
 
-HU005 – Ver Eventos Disponibles
+**HU005 – Ver Eventos Disponibles**
 Identificador | HU005
 -- | --
 Nombre | Ver Eventos Disponibles
