@@ -11,6 +11,8 @@ Criterios de aceptación | • El nombre del evento no puede estar vacío
   | • El evento debe guardarse correctamente y mostrarse en la lista
 Autor | Tatiana Bravo / Dana Salazar
 
+
+
 HU002 – Comprar Boletas
 Identificador | HU002
 -- | --
@@ -25,6 +27,8 @@ Criterios de aceptación | • El usuario puede comprar máximo 10 boletas por c
   | • El estado inicial debe ser "Reservada"
 Autor | Tatiana Bravo / Dana Salazar
 
+
+
 HU003 – Reportar Pago de Boletas
 Identificador | HU003
 -- | --
@@ -37,6 +41,8 @@ Criterios de aceptación | • El sistema debe solicitar la cédula del comprado
   | • Si el pago es correcto, el estado cambia a "Pagada"
   | • Las boletas se asignan al comprador
 Autor | Tatiana Bravo / Dana Salazar
+
+
 
 HU004 – Ver Compras Realizadas
 Identificador | HU004
@@ -51,6 +57,8 @@ Criterios de aceptación | • Debe mostrar nombre del evento
   | • Fecha del evento
   | • Deben mostrarse ordenadas desde la más reciente
 Autor | Tatiana Bravo / Dana Salazar
+
+
 
 HU005 – Ver Eventos Disponibles
 Identificador | HU005
