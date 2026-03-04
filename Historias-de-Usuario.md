@@ -10,6 +10,15 @@ Criterios de aceptación | • El nombre del evento no puede estar vacío
   | • No debe existir un evento con el mismo nombre y fecha
   | • El evento debe guardarse correctamente y mostrarse en la lista
 Autor | Tatiana Bravo / Dana Salazar
+Criterio | Comentario | Realizado por | Solucionado
+-- | -- | -- | --
+Independiente | Puede desarrollarse como módulo propio dentro del sistema | Tatiana Bravo / Dana Salazar | Sí
+Negociable | Se pueden ajustar campos o validaciones sin cambiar el objetivo principal | Tatiana Bravo / Dana Salazar | Sí
+Valiosa | Permite habilitar la venta de boletas y la gestión de eventos | Tatiana Bravo / Dana Salazar | Sí
+Estimable | Se puede calcular el tiempo de desarrollo según las validaciones requeridas | Tatiana Bravo / Dana Salazar | Sí
+Pequeña | Se enfoca únicamente en la creación del evento | Tatiana Bravo / Dana Salazar | Sí
+Testeable | Puede verificarse mediante validaciones y pruebas funcionales | Tatiana Bravo / Dana Salazar | Sí
+
 
 
 
@@ -27,6 +36,16 @@ Criterios de aceptación | • El usuario puede comprar máximo 10 boletas por c
   | • El estado inicial debe ser "Reservada"
 Autor | Tatiana Bravo / Dana Salazar
 
+Criterio | Comentario | Realizado por | Solucionado
+-- | -- | -- | --
+Independiente | Funciona como proceso propio dentro del sistema | Tatiana Bravo / Dana Salazar | Sí
+Negociable | Se pueden modificar métodos de pago o reglas de compra | Tatiana Bravo / Dana Salazar | Sí
+Valiosa | Permite al usuario asegurar su asistencia al evento | Tatiana Bravo / Dana Salazar | Sí
+Estimable | El esfuerzo puede calcularse según validaciones y control de reservas | Tatiana Bravo / Dana Salazar | Sí
+Pequeña | Se limita al proceso de compra y reserva | Tatiana Bravo / Dana Salazar | Sí
+Testeable | Se puede validar mediante pruebas de disponibilidad, límite y reserva | Tatiana Bravo / Dana Salazar | Sí
+
+
 
 
 HU003 – Reportar Pago de Boletas
@@ -41,6 +60,16 @@ Criterios de aceptación | • El sistema debe solicitar la cédula del comprado
   | • Si el pago es correcto, el estado cambia a "Pagada"
   | • Las boletas se asignan al comprador
 Autor | Tatiana Bravo / Dana Salazar
+
+Criterio | Comentario | Realizado por | Solucionado
+-- | -- | -- | --
+Independiente | Es un proceso separado del registro y compra | Tatiana Bravo / Dana Salazar | Sí
+Negociable | Se puede ajustar el método de validación del pago | Tatiana Bravo / Dana Salazar | Sí
+Valiosa | Permite confirmar definitivamente la compra del usuario | Tatiana Bravo / Dana Salazar | Sí
+Estimable | Puede estimarse según las validaciones del sistema | Tatiana Bravo / Dana Salazar | Sí
+Pequeña | Solo gestiona la confirmación de pago | Tatiana Bravo / Dana Salazar | Sí
+Testeable | Se comprueba validando reserva existente y coincidencia del valor pagado | Tatiana Bravo / Dana Salazar | Sí
+
 
 
 
@@ -58,6 +87,15 @@ Criterios de aceptación | • Debe mostrar nombre del evento
   | • Deben mostrarse ordenadas desde la más reciente
 Autor | Tatiana Bravo / Dana Salazar
 
+Criterio | Comentario | Realizado por | Solucionado
+-- | -- | -- | --
+Independiente | No depende directamente de otros procesos activos | Tatiana Bravo / Dana Salazar | Sí
+Negociable | Se pueden ajustar los campos mostrados en el listado | Tatiana Bravo / Dana Salazar | Sí
+Valiosa | Permite al usuario verificar el estado de sus compras | Tatiana Bravo / Dana Salazar | Sí
+Estimable | Es funcionalidad de consulta sencilla de estimar | Tatiana Bravo / Dana Salazar | Sí
+Pequeña | Se limita a mostrar información almacenada | Tatiana Bravo / Dana Salazar | Sí
+Testeable | Se puede validar revisando el orden y los datos mostrados | Tatiana Bravo / Dana Salazar | Sí
+
 
 
 HU005 – Ver Eventos Disponibles
@@ -70,4 +108,13 @@ Criterios de aceptación | • Debe mostrar nombre del evento
   | • Boletas disponibles por zona
   | • Desde esta pantalla se debe poder iniciar la reserva
 Autor | Tatiana Bravo / Dana Salazar
+
+Criterio | Comentario | Realizado por | Solucionado
+-- | -- | -- | --
+Independiente | Funciona como módulo de consulta independiente | Tatiana Bravo / Dana Salazar | Sí
+Negociable | Se puede modificar la forma de visualización de eventos | Tatiana Bravo / Dana Salazar | Sí
+Valiosa | Permite al usuario conocer la oferta disponible | Tatiana Bravo / Dana Salazar | Sí
+Estimable | Es funcionalidad simple de listar información | Tatiana Bravo / Dana Salazar | Sí
+Pequeña | Se enfoca únicamente en mostrar eventos | Tatiana Bravo / Dana Salazar | Sí
+Testeable | Se puede validar verificando la información mostrada | Tatiana Bravo / Dana Salazar | Sí
 
