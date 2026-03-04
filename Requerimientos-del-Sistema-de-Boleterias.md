@@ -1,83 +1,91 @@
-1. Requerimientos Funcionales
-RF1 – Crear Evento
-Como usuario quiero crear un evento con la siguiente información:
+**RF1 – Crear Evento**
+Identificador | RF1
+Nombre | Crear Evento
+Historia de Usuario | Como usuario quiero crear un evento para habilitar la venta de boletas.
+Datos requeridos | Nombre del evento
+  | Fecha
+  | Hora
+  | Lugar
+  | Patrocinador
+  | Número total de boletas
+  | Número de boletas por ubicación
+Distribución de localidades | Zona A: 200 boletas
+  | Zona B: 100 boletas
+  | Zona C: 50 boletas
 
-Nombre del evento
-Fecha
-Hora
-Lugar
-Patrocinador
-Número total de boletas
-Número de boletas por ubicación
-Distribución de localidades:
+**RF2 – Comprar Boletas**
+Elemento | Descripción
+-- | --
+Identificador | RF2
+Nombre | Comprar Boletas
+Historia de Usuario | Como usuario quiero comprar boletas para un evento para asegurar mi asistencia.
+Datos solicitados | Nombre del evento
+  | Identificación de la zona
+  | Número de boletas
+  | Método de pago
+Métodos de pago permitidos | Tarjeta de crédito
+  | Tarjeta débito
+  | PSE
+Información del comprador | Nombre del comprador
+  | Identificación (cédula)
+Restricciones | Máximo 10 boletas por compra
+  | Puede comprar boletas de diferentes zonas
+Regla de reserva | Las boletas se reservan por 24 horas
+  | Si no se paga en ese tiempo, vuelven a estar disponibles
+  | El control del tiempo se realiza mediante archivo de propiedades
 
-Zona A: 200 boletas
-Zona B: 100 boletas
-Zona C: 50 boletas
-RF2 – Comprar Boletas
-Como usuario quiero comprar boletas para un evento, ingresando los siguientes datos:
+**RF3 – Reportar Pago de Boletas**
+Elemento | Descripción
+-- | --
+Identificador | RF3
+Nombre | Reportar Pago
+Historia de Usuario | Como usuario quiero reportar el pago de mis boletas reservadas para confirmarlas definitivamente.
+El sistema debe | Solicitar número de identificación del comprador
+  | Verificar existencia de reserva
+  | Solicitar número de comprobante de pago
+  | Validar que el valor pagado coincida con el valor real
+Si el pago es correcto | Cambiar estado a “Pagada”
+  | Asignar boletas al comprador
 
-Nombre del evento
-Identificación de la zona
-Número de boletas
-Método de pago:
-Tarjeta de crédito
-Tarjeta débito
-PSE
-Restricciones:
+**RF4 – Ver Compras Realizadas**
+Elemento | Descripción
+-- | --
+Identificador | RF4
+Nombre | Ver Compras Realizadas
+Historia de Usuario | Como usuario quiero ver mis compras realizadas para consultar su estado.
+Información mostrada | Nombre del evento
+  | Número de boletas compradas
+  | Ubicaciones (Ejemplo: K11)
+  | Valor a pagar
+  | Estado (Reservada, Pagada, Cancelada por no pago)
+  | Fecha del evento
+Orden | Deben mostrarse desde la más reciente
 
-El usuario puede comprar boletas de diferentes zonas.
-El usuario puede comprar máximo 10 boletas por compra.
-Debe registrar:
-Nombre del comprador
-Identificación (cédula)
-Regla de reserva:
+**RF5 – Ver Eventos Disponibles**
 
-Las boletas se mantendrán reservadas durante 24 horas.
-Si no se realiza el pago en ese tiempo, las boletas quedarán nuevamente disponibles.
-Para el control del tiempo se utilizará un archivo de propiedades.
-RF3 – Reportar Pago de Boletas
-Como usuario quiero reportar el pago de las boletas reservadas.
+Elemento | Descripción
+-- | --
+Identificador | RF5
+Nombre | Ver Eventos Disponibles
+Historia de Usuario | Como usuario quiero visualizar los eventos disponibles para decidir cuál reservar.
+Información mostrada | Nombre del evento
+  | Fecha del evento
+  | Boletas disponibles por zona
+Funcionalidad adicional | Permitir redirigir al proceso de reserva
 
-El sistema deberá:
 
-Solicitar número de identificación del comprador.
-Verificar si existe una reserva en el sistema.
-Solicitar número de comprobante de pago.
-Validar que el valor pagado coincida con el valor de las boletas.
-Si el pago es correcto:
+Regla | Descripción
+-- | --
+RN001 | No se pueden vender más boletas de las disponibles
 
-Las boletas se registrarán como pagadas.
-Se asignarán al comprador.
-RF4 – Ver Compras Realizadas
-Como usuario quiero ver el listado de las compras de boletas que he realizado y su estado.
 
-La información mostrada debe incluir:
+Regla | Descripción
+-- | --
+RN002 | Máximo 10 boletas por usuario en una compra
 
-Nombre del evento
-Número de boletas compradas
-Ubicaciones (Ejemplo: K11)
-Valor a pagar
-Estado:
-Reservada
-Pagada
-Cancelada por no pago
-Fecha del evento
-Orden:
 
-Las compras deben mostrarse ordenadas por fecha, desde la más reciente.
-RF5 – Ver Eventos Disponibles
-Como usuario quiero ver la lista de los eventos disponibles.
+Regla | Descripción
+-- | --
+RN004 | Las boletas canceladas por no pago vuelven a estar disponibles
 
-La información debe incluir:
 
-Nombre del evento
-Fecha del evento
-Boletas disponibles por zona (localidad)
-Desde esta pantalla el sistema debe permitir redirigir al proceso de reserva de boletas.
-
-2. Reglas de Negocio
-No se pueden vender más boletas de las disponibles.
-Máximo 10 boletas por usuario en una compra.
-Las reservas vencen en 24 horas si no se reporta el pago.
-Las boletas canceladas por no pago vuelven a estar disponibles.
