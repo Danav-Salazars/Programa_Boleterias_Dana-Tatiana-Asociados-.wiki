@@ -1,4 +1,7 @@
 **RF1 – Crear Evento**
+
+Elemento | Descripción
+-- | --
 Identificador | RF1
 Nombre | Crear Evento
 Historia de Usuario | Como usuario quiero crear un evento para habilitar la venta de boletas.
@@ -12,6 +15,8 @@ Datos requeridos | Nombre del evento
 Distribución de localidades | Zona A: 200 boletas
   | Zona B: 100 boletas
   | Zona C: 50 boletas
+
+
 
 **RF2 – Comprar Boletas**
 Elemento | Descripción
