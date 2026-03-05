@@ -1,6 +1,6 @@
 ANALISIS
 
-[Home](Home/_edit)
+[Home](Programa_Boleterias_Dana-Tatiana-Asociados)
 
 [Requerimientos](Requerimientos-del-Sistema-de-Boleterias)
 
