@@ -1,6 +1,6 @@
 ANALISIS
 
-[Programa_Boleterias_Dana-Tatiana-Asociados](Programa_Boleterias_Dana-Tatiana-Asociados)
+[Home](Programa_Boleterias_Dana-Tatiana-Asociados-/wiki)
 
 
 [Requerimientos](Requerimientos-del-Sistema-de-Boleterias)
