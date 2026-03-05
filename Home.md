@@ -28,3 +28,7 @@ Diagramas UML
 Prototipos del sistema
 
 Nuestro propósito es aplicar buenas prácticas de Ingeniería de Software y metodologías ágiles para garantizar un sistema organizado, funcional y alineado con las necesidades del usuario.
+| Integrantes                     | Correo                              | Rol            |
+|---------------------------------|--------------------------------------|----------------|
+| Angye Tatiana Bravo Tamayo      | angyet-bravot@unilibre.edu.co        | Desarrollador |
+| Dana Valentina Salazar Suarez   | danav-salazars@unilibre.edu.co       | Desarrollador |
