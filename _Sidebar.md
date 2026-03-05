@@ -1,5 +1,8 @@
 ANALISIS
 
+[Figma Prototipo](Figma‐Prototipo)
+
+
 [Requerimientos](Requerimientos-del-Sistema-de-Boleterias)
 
 
