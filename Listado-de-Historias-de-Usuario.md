@@ -28,27 +28,7 @@ Testeable | Se puede validar mediante pruebas de disponibilidad, límite y reser
 
 
 
-**HU003 – Reportar Pago de Boletas**
-Identificador | HU003
--- | --
-Nombre | Reportar Pago
-Descripción | Como usuario quiero reportar el pago de mis boletas reservadas para confirmar definitivamente mi compra y asegurar mis asientos.
-Criterios de aceptación | • El sistema debe solicitar la cédula del comprador
-  | • Debe verificar que exista una reserva activa
-  | • Debe solicitar número de comprobante de pago
-  | • Debe validar que el valor pagado sea correcto
-  | • Si el pago es correcto, el estado cambia a "Pagada"
-  | • Las boletas se asignan al comprador
-Autor | Tatiana Bravo / Dana Salazar
 
-Criterio | Comentario | Realizado por | Solucionado
--- | -- | -- | --
-Independiente | Es un proceso separado del registro y compra | Tatiana Bravo / Dana Salazar | Sí
-Negociable | Se puede ajustar el método de validación del pago | Tatiana Bravo / Dana Salazar | Sí
-Valiosa | Permite confirmar definitivamente la compra del usuario | Tatiana Bravo / Dana Salazar | Sí
-Estimable | Puede estimarse según las validaciones del sistema | Tatiana Bravo / Dana Salazar | Sí
-Pequeña | Solo gestiona la confirmación de pago | Tatiana Bravo / Dana Salazar | Sí
-Testeable | Se comprueba validando reserva existente y coincidencia del valor pagado | Tatiana Bravo / Dana Salazar | Sí
 
 
 
