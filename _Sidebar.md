@@ -1,6 +1,6 @@
 ANALISIS
 
-[Figma Prototipo](Figma‐Prototipo)
+[Programa_Boleterias_Dana-Tatiana-Asociados](Programa_Boleterias_Dana-Tatiana-Asociados)
 
 
 [Requerimientos](Requerimientos-del-Sistema-de-Boleterias)
