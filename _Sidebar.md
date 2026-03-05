@@ -10,6 +10,6 @@
 
 ---
 
-**VERSION ANTERIOR-DIAGRAMA CASOS DE USO**
+**VERSION ANTERIOR**
 
-* [CU_01‐Crear evento](CU_01‐Crear-evento)
+* [Historias de Usuario](Historias-de-Usuario)
