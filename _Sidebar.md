@@ -12,3 +12,6 @@ ANALISIS
 
 
 [Diagrama de clases ](Diagrama-de-clases)
+
+
+[Figma Prototipo](Figma‐Prototipo)
