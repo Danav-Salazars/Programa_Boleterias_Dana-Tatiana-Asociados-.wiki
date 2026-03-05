@@ -2,7 +2,7 @@
 
 * [Home](Programa_Boleterias_Dana-Tatiana-Asociados)
 
-* [Requerimientos](Requerimientos-del-Sistema-de-Boleterias)
+* [Historias de Usuario](Historias-de-Usuario)
 
 * [Listado de Historias de usuario ](Listado-de-Historias-de-Usuario)
 
