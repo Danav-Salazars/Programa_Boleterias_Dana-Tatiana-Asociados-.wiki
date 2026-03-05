@@ -12,6 +12,6 @@
 
 ---
 
-**VERSION ANTERIOR**
+**VERSION ANTERIOR-Casos de Uso**
 
-* [Diagrama casos de uso ](Diagrama-casos-de-uso)
+* [CU_01‐Crear evento](CU_01‐Crear evento)
