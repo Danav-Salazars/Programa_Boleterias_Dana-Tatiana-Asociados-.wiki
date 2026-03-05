@@ -2,7 +2,6 @@ ANALISIS
 
 [Home](Home/_edit)
 
-
 [Requerimientos](Requerimientos-del-Sistema-de-Boleterias)
 
 
