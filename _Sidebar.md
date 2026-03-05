@@ -8,3 +8,7 @@ ANALISIS
 
 
 [Historias de usuario ](Historias-de-Usuario)
+
+
+
+[Diagrama de clases ](Diagrama-de-clases)
