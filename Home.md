@@ -5,8 +5,6 @@
 | Dana Valentina Salazar Suarez   | danav-salazars@unilibre.edu.co       | Desarrollador |
 
 
-Bienvenidos al Sistema de Boleterías
-Programa_Boleterias_Dana-Tatiana-Asociados
 
 Les damos la bienvenida a la Wiki oficial del proyecto Sistema de Boleterías, desarrollado por Tatiana Bravo y Dana Salazar.
 Este proyecto tiene como objetivo diseñar e implementar una solución tecnológica para la gestión de eventos y la venta de boletas.
