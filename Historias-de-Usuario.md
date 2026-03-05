@@ -79,18 +79,5 @@ Información mostrada | Nombre del evento
 Funcionalidad adicional | Permitir redirigir al proceso de reserva
 
 
-Regla | Descripción
--- | --
-RN001 | No se pueden vender más boletas de las disponibles
-
-
-Regla | Descripción
--- | --
-RN002 | Máximo 10 boletas por usuario en una compra
-
-
-Regla | Descripción
--- | --
-RN004 | Las boletas canceladas por no pago vuelven a estar disponibles
 
 
