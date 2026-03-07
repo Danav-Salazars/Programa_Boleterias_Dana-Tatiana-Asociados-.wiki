@@ -6,6 +6,9 @@
 
 * [Figma Prototipo](Figma‐Prototipo)
 
+* [Requerimientos](Requerimientos)
+
+
 ---
 
 
