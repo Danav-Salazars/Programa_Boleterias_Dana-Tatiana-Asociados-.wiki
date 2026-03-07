@@ -6,10 +6,11 @@
 
 * [Figma Prototipo](Figma‐Prototipo)
 
-* [Requerimientos](Requerimientos)
 
 
 ---
+**REQUERIMIENTOS**
+* [Requerimientos](Requerimientos)
 
 
 
