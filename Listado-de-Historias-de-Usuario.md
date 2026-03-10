@@ -4,7 +4,7 @@
 | [HU_002](HU_002) | Comprar boletas | L | Alta | @tatianabravo091-prog |
 | [HU_003](HU_003) | Reportar pago | M | Alta | @Danav-Salazars |
 | [HU_004](HU_004) | Consultar mis compras | M | Media | @tatianabravo091-prog |
-| [HU_005](HU_005) | Listar eventos disponibles | S | Media | @Danav-Salazars |
+| [HU_005](HU_005) | Listar eventos disponibles | S | Media |[Dana Valentina Salazar Suarez](https://github.com/Danav-Salazars) |
 
  
 PU= Talla de camisetas
