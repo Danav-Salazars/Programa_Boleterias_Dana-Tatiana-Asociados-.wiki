@@ -1,6 +1,6 @@
 | Código | Nombre | PU | Prioridad | Responsable |
 |--------|--------|----|-----------|-------------|
-| [HU_001](HU_001) | Crear evento | M | Alta | @Danav-Salazars |
+| [HU_001](HU_001) | Crear evento | M | Alta | [Dana Valentina Salazar Suarez](https://github.com/Danav-Salazars) |
 | [HU_002](HU_002) | Comprar boletas | L | Alta | @tatianabravo091-prog |
 | [HU_003](HU_003) | Reportar pago | M | Alta | @Danav-Salazars |
 | [HU_004](HU_004) | Consultar mis compras | M | Media | @tatianabravo091-prog |
